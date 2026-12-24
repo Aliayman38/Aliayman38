@@ -24,4 +24,7 @@
 * **Optimization & Deployment:** LoRA/QLoRA fine-tuning, FP16 and INT8 quantization, ONNX export, and inference APIs with FastAPI and Flask.
 
 ### 💻 Technical Stack
-`Python` · `PyTorch` · `Hugging Face` · `OpenCV` · `YOLO` · `RT-DETR` · `LangGraph` · `LlamaIndex` · `FastAPI` · `Flask` · `Docker` · `Git`
+`Python` · `PyTorch` · `Hugging Face` · `ONNX` · `OpenCV` · `YOLO` · `RT-DETR` · `LangGraph` · `LlamaIndex` · `FastAPI` · `Flask` · `Docker` · `Git`
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/ali-al-qoraan-294517373)
